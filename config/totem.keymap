@@ -262,6 +262,17 @@
             #binding-cells = <0>;
             bindings = <&macro_tap &kp N8 &kp UP>;
         };
+
+        mon_toggle: monitor_toggle_macro {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&macro_press &kp LGUI>,
+                <&macro_press &kp LSHIFT>,
+                <&macro_tap &kp F12>,
+                <&macro_release &kp LSHIFT>,
+                <&macro_release &kp LGUI>;
+        };
     };
 
 /* ---------------------------------------------------------------------------------------------------------------------------------------------------- 
@@ -313,7 +324,7 @@
                 &trans       &kp F7     &kp F8       &kp F9      &kp F10         &bt BT_CLR   &trans      &trans       &trans      &trans
                 &trans       &kp F4     &kp F5       &kp F6      &kp F11         &trans       &trans      &sys_reset   &trans      &trans
     &trans      &trans       &kp F1     &kp F2       &kp F3      &kp F12         &trans       &trans      &trans       &trans      &trans    &trans
-                                        &trans       &trans      &kp LS(SPACE)   &bt BT_NXT   &bt BT_PRV  &out OUT_TOG
+                                        &mon_toggle  &trans      &kp LS(SPACE)   &bt BT_NXT   &bt BT_PRV  &out OUT_TOG
             >;
         };
     };
