@@ -202,7 +202,7 @@
         mm_sk_alt_excl: mm_sk_alt_excl {
             compatible = "zmk,behavior-mod-morph";
             #binding-cells = <0>;
-            bindings = <&sk LALT>, <&kp EXCL>;
+            bindings = <&sk LALT>, <&kp SPACE>;
             mods = <MOD_LGUI>;
         };
 
